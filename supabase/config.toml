@@ -1,0 +1,7 @@
+project_id = "birudexhroyudsmlpraq"
+
+[functions.chat]
+verify_jwt = false
+
+[functions.summarize]
+verify_jwt = false
